@@ -22,4 +22,3 @@ A secure Hospital Management System built with Flask and PostgreSQL.
 - Voice Recognition
 - AES Encryption
 
-## Project Structure
